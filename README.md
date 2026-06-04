@@ -18,6 +18,8 @@ Layer-2 = Datalink Layer ( Mac Address, Frame, EUI-48,64, Switch)
 
 Layer-1 = Physical Layer (Includes Cables & Fibers or signals)
 
+I usally Memorise all 7 layers with ((ALL PEOPLE SEEM TO NEED DATA PROCCESSING))
+
 
 Layer-1 Physical Layer in detail 
 - Includes cables fiber or signal and when we refer to problems to cable or wires then we are reffering to L1)

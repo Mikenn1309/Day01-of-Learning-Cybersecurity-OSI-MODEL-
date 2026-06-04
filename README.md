@@ -30,7 +30,8 @@ Layer-3 Network Layer in detail
 - Router Layer (Reffering to IP Address)
 
 Layer-4 Transport Layer in detail 
--Post office Layer (Transport pacakages to the other devices using src ip/mac to desination ip/mac)
+
+- Post office Layer (Transport pacakages to the other devices using src ip/mac to desination ip/mac)
 -usses TCP- transmission control protocol AND UDP-user datagram protocol
 
 Layer-5 Session Layer in detail 

@@ -23,7 +23,7 @@ Layer-1 Physical Layer in detail
 - Includes cables fiber or signal and when we refer to problems to cable or wires then we are reffering to L1)
 
 Layer-2 Datalink Layer in detail 
--Includes MAC Address, Frame etc. Connection Between Devices) (often a physical sticker of mac address on devices)
+- Includes MAC Address, Frame etc. Connection Between Devices) (often a physical sticker of mac address on devices)
 - The Switching Layer
 
 Layer-3 Network Layer in detail 
@@ -35,10 +35,10 @@ Layer-4 Transport Layer in detail
 -usses TCP- transmission control protocol AND UDP-user datagram protocol
 
 Layer-5 Session Layer in detail 
--communication layer often refers to problem of start restart stop 
+- communication layer often refers to problem of start restart stop 
 
 Layer-6 Presention layer in detail 
--data encryption and decryption
+- data encryption and decryption
 - often combined with application layer
 
 Layer-7 Application Layer in detail 
